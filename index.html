@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #fff;
+    }
+
+    .container {
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      max-width: 400px;
+    }
+
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff1e4d;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <!-- PHOTO -->
+  <img src="baby pal.jpg" alt="Her Photo">
+
+  <!-- TITLE -->
+  <h1>Hey Palchin 💖</h1>
+
+  <!-- MESSAGE -->
+  <p>
+    I know today might not be the easiest for you...  
+    but I just want you to remember one thing —  
+    you're stronger than you think, and way more special than you realize. 💫  
+  </p>
+
+  <p>
+    So today, no stress, no overthinking...  
+    just rest, smile a little, and let me be the reason you feel better. 😊  
+  </p>
+
+  <p>
+    If I could take away your pain, I would do it without thinking twice.  
+    Till then… I'm right here for you ❤️
+  </p>
+
+  <div class="heart">❤️</div>
+
+  <button onclick="showMessage()">Click Me 💌</button>
+</div>
+
+<script>
+  function showMessage() {
+    alert("You deserve all the comfort, happiness, and love today 💖");
+  }
+</script>
+
+</body>
+</html>
